@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Strawmaze — Farm Tower Defense">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf4df"/>
+      <stop offset="1" stop-color="#f6e3c2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <circle cx="1000" cy="140" r="70" fill="#e9c46a"/>
+  <rect y="420" width="1200" height="210" fill="#c8a06e"/>
+  <g fill="#b98a5e">
+    <rect y="420" width="1200" height="26"/>
+    <rect y="486" width="1200" height="20"/>
+    <rect y="548" width="1200" height="20"/>
+  </g>
+  <!-- fence posts -->
+  <g stroke="#8a6a42" stroke-width="10" stroke-linecap="round">
+    <line x1="150" y1="470" x2="150" y2="560"/>
+    <line x1="640" y1="470" x2="640" y2="560"/>
+    <line x1="1130" y1="470" x2="1130" y2="560"/>
+  </g>
+  <g stroke="#a3805a" stroke-width="7" stroke-linecap="round">
+    <line x1="150" y1="495" x2="640" y2="495"/>
+    <line x1="640" y1="495" x2="1130" y2="495"/>
+    <line x1="150" y1="530" x2="640" y2="530"/>
+    <line x1="640" y1="530" x2="1130" y2="530"/>
+  </g>
+  <!-- scarecrow -->
+  <g>
+    <line x1="890" y1="360" x2="890" y2="470" stroke="#8a6a42" stroke-width="12" stroke-linecap="round"/>
+    <line x1="800" y1="392" x2="980" y2="392" stroke="#8a6a42" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="890" cy="330" r="46" fill="#e9c46a"/>
+    <path d="M840 306 h100 l-14 -26 h-72 z" fill="#caa54f"/>
+    <circle cx="875" cy="326" r="6" fill="#4a3426"/>
+    <circle cx="905" cy="326" r="6" fill="#4a3426"/>
+    <path d="M872 348 q18 14 36 0" stroke="#4a3426" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="600" y="250" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="92" font-weight="800" fill="#4a3426">Strawmaze</text>
+  <text x="600" y="322" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="600" fill="#7b6a58">Farm Tower Defense</text>
+</svg>

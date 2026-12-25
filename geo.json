@@ -1,0 +1,6 @@
+{
+  "host": "strawmaze.ipe.rest",
+  "langs": ["en", "ko", "ja", "zh-Hant", "es", "pt-BR", "fr", "de", "id", "th", "vi", "tr"],
+  "org": {"name": "ipe()", "url": "https://ipe.rest/"},
+  "sitemaps": ["https://strawmaze.ipe.rest/sitemap.xml"]
+}

@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+/vendor/ipe_web_kit/
+/vendor/_kit_src/
+/.kitsrc/
+/_site/
