@@ -158,6 +158,7 @@ a.action:hover { background: #cf6531; }
   padding: 0;
   list-style: none;
 }
+.gallery li { min-width: 0; margin: 0; }
 .gallery figure { margin: 0; }
 .gallery img {
   display: block;
@@ -176,6 +177,8 @@ a.action:hover { background: #cf6531; }
 .page .intro { margin-block-start: .7rem; }
 .page-section { max-width: 48rem; margin-block-start: 1.6rem; }
 .page-section h2 { margin-block-end: .55rem; }
+/* 갤러리는 히어로·소개와 같은 폭(62rem)을 쓴다 — 48rem 상한이 1280px 에서 갤러리만 안쪽으로 밀어 어긋나게 했다. */
+.gallery-section { max-width: none; }
 .page-section a, .page .back { display: inline-flex; min-height: 44px; align-items: center; font-weight: 700; }
 .page .back { margin-block-start: 1.2rem; }
 .steps { margin: 0; padding-inline-start: 1.4rem; }

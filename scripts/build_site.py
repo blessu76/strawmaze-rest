@@ -78,7 +78,7 @@ def facts(copy):
 
 
 def shot(url, caption):
-    return f'<figure><img src="{esc(url)}" alt="{esc(caption)}" width="331" height="720" loading="lazy"><figcaption>{esc(caption)}</figcaption></figure>'
+    return f'<li><figure><img src="{esc(url)}" alt="{esc(caption)}" width="331" height="720" loading="lazy"><figcaption>{esc(caption)}</figcaption></figure></li>'
 
 
 def render_home(lang, copy, artwork):
@@ -102,7 +102,7 @@ def render_home(lang, copy, artwork):
 <section class="how wrap">
   <div><h2>{esc(copy["how"])}</h2><ol>{rules}</ol></div>
 </section>
-<section class="page-section wrap">
+<section class="page-section gallery-section wrap">
   <h2>{esc(copy["galleryTitle"])}</h2>
   <ul class="gallery">{gallery}</ul>
 </section>"""
