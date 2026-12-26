@@ -241,7 +241,7 @@ def llms_txt(pages):
 
 
 def artwork_urls():
-    og = (ROOT / "assets/design/og.svg").read_bytes()
+    og = (ROOT / "assets/design/og.png").read_bytes()
     icon180 = (ROOT / "assets/design/icon-180.png").read_bytes()
     shots = {}
     data = {}
@@ -250,7 +250,7 @@ def artwork_urls():
         data[name] = raw
         shots[name] = asset_url(f"screens/{name}.png", raw)
     return {
-        "og": asset_url("design/og.svg", og),
+        "og": asset_url("design/og.png", og),
         "icon180": asset_url("design/icon-180.png", icon180),
         "shots": shots,
     }, data
@@ -272,7 +272,7 @@ def expected_files(pages):
         "assets/language.js": script,
         "assets/ipe-kit.css": ui.CSS.read_bytes(),
         "assets/ipe-lang.js": langswitch.JS.read_bytes(),
-        "assets/design/og.svg": (ROOT / "assets/design/og.svg").read_bytes(),
+        "assets/design/og.png": (ROOT / "assets/design/og.png").read_bytes(),
         "assets/design/icon-180.png": (ROOT / "assets/design/icon-180.png").read_bytes(),
         "assets/design/icon-512.png": (ROOT / "assets/design/icon-512.png").read_bytes(),
         "robots.txt": robots_txt(),

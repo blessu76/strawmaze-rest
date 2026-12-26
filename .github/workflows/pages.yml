@@ -7,8 +7,11 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
+
+# [SHA_BLOCK_START]
+# Pin every external GitHub Action to a full commit SHA (with the release tag in a trailing comment).
+# SHA_PINS
+# [SHA_BLOCK_END]
 
 concurrency:
   group: pages
@@ -31,6 +34,10 @@ jobs:
   deploy:
     needs: check
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
